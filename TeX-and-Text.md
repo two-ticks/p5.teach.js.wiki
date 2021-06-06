@@ -34,16 +34,17 @@ function draw() {
 }
 
 async function reel() {
-  let tex = createTeX(' \\displaystyle\\oint H\\cdot dl = \\iint   {\\color\{blue\}\{(\\nabla \\times  H)\}}  dS');
+  let tex = createTeX('\\oint H\\cdot dl = \\iint   {\\color\{blue\}\{(\\nabla \\times  H)\}} dS');
   tex.position(30,50);
   tex.size(350);
 
-  let texty = createText("p5.teach");
-  texty.position(100, 0); 
-  texty.size(40);
+  let texty = createText("Ampere Circulation Law");
+  texty.position(25, 50); 
+  texty.size(35);
   
   play(tex, 'all-at-once'); 
   await scene.delay(4000); //waiting for 4000 ms
   play(texty);
 }
+
 ```
