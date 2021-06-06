@@ -19,8 +19,8 @@ let tex = createTeX('\\overrightarrow{F}_{12} = k_e \\frac{q_1 q_2}{r^2}');
 `object.size(width, height)` sets size of the object to `(width, height)`
 
 
-## example for TeX and Text 
-
+## Example for createTeX and createText 
+[🔗example sketch](https://editor.p5js.org/radium.scientist/sketches/1YDfYFeF9)
 ```js
 function setup() {
   createCanvas(400, 400);
